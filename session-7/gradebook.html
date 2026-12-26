@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Gradebook</title>
+    <link rel="stylesheet" href="gradebook.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Gradebook</h1>
+        <p>Student Performance Dashboard</p>
+    </header>
+
+    <main>
+
+        <section id="stats-section">
+            <article class="stat-card">
+                <h3>Class Average</h3>
+                <p id="class-average">0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Honor Students</h3>
+                <p id="honor-count">0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>At-Risk Students</h3>
+                <p id="risk-count">0</p>
+            </article>
+        </section>
+
+        <section id="gradebook-section">
+            <h2>Student Grades</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Average</th>
+                        <th>Letter Grade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="student-table-body">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="gradebook.js"></script>
+</body>
+</html>
