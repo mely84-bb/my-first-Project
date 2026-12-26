@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker | Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Task Tracker</h1>
+        <p>Manage Your Daily Tasks</p>
+    </header>
+
+    <main>
+        <section id="task-section">
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter a new task..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" id="add-button">
+                    Add Task
+                </button>
+            </form>
+
+            <p id="error-message"></p>
+
+            <div id="task-info">
+                <p id="items-remaining">0 Items Remaining</p>
+            </div>
+
+            <div id="filter-buttons">
+                <button
+                    type="button"
+                    class="filter-button active"
+                    data-filter="all"
+                >
+                    All
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-filter="active"
+                >
+                    Active
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-filter="completed"
+                >
+                    Completed
+                </button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+        </section>
+    </main>
+
+    <script src="tasks.js"></script>
+</body>
+</html>
