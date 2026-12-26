@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafteh-Negar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <h1>Hafteh-Negar</h1>
+            <p>Your Weekly Habit Tracker</p>
+        </div>
+
+        <p id="week-date">Current Week</p>
+
+        <div class="datetime-container">
+            <p id="current-date"></p>
+            <p id="current-time"></p>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="stats-section">
+            <h2>Weekly Overview</h2>
+
+            <article class="stat-card">
+                <h3>Week Progress</h3>
+                <p id="week-progress">0%</p>
+                <progress id="progress-bar" value="0" max="100"></progress>
+            </article>
+
+            <article class="stat-card">
+                <h3>Today's Habits</h3>
+                <p id="today-count">0 / 0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Best Streak</h3>
+                <p id="best-streak">0 Days</p>
+            </article>
+        </section>
+
+        <section id="add-section">
+            <h2>Add New Habit</h2>
+
+            <form id="habit-form">
+                <label for="habit-input">Habit Title</label>
+
+                <input
+                    type="text"
+                    id="habit-input"
+                    placeholder="Enter a new habit..."
+                >
+
+                <button type="submit">Add Habit</button>
+            </form>
+
+            <p id="error-message"></p>
+        </section>
+
+        <section id="habits-section">
+            <h2>My Weekly Habits</h2>
+
+            <div id="habit-list">
+                <p id="empty-message">
+                    No habits yet. Add your first habit!
+                </p>
+            </div>
+        </section>
+
+        <section id="reset-section">
+            <button type="button" id="reset-button">
+                Reset Week
+            </button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
